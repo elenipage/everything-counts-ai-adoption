@@ -10,7 +10,7 @@ Using UK data from an opinion study panel, this project investigates how income,
 - **Freely available from:** [ESS Data Portal](https://ess.sikt.no/en/datafile/c927b7cf-1355-4970-9c12-a8f53913f9d4)
 - **Unit of observation:** one row = one person
 - **Coverage:** Adults over the age of 18, filtered to respondents based in the UK.
-- **Weights:** This project uses the column **w5weight** to adjust the results to better reflect the UK adult population on age, gender, education and region. This guidance came from the *CRONOS-3 user guide*, section 4, which recommends it as the default for single-wave and single-country analysis. I applied this weight in all reported averages, percentages and regressions.
+- **Weights:** This project uses the column **w5weight** to adjust the results to better reflect the UK adult population on age, gender, education and region. This guidance came from the _CRONOS-3 user guide_, section 4, which recommends it as the default for single-wave and single-country analysis. I applied this weight in all reported averages, percentages and regressions.
 - **Dates of data collection**: 14/05/2025 - 11/06/2025
 - **Size after filtering:** 1095 × 26
 
